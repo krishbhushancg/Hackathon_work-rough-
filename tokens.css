@@ -1,0 +1,114 @@
+/* TECHNOVA 2026 — DESIGN TOKENS
+   Import this file before your main stylesheet:
+   @import url("tokens.css");
+*/
+
+:root {
+  /* Brand colors */
+  --color-background: #101426;
+  --color-surface: #191F36;
+  --color-surface-raised: #252B49;
+  --color-primary: #6C63FF;
+  --color-primary-hover: #8179FF;
+  --color-accent: #00D4FF;
+
+  /* Text colors */
+  --color-text: #F8FAFC;
+  --color-text-muted: #A5AEC3;
+  --color-text-subtle: #77829B;
+  --color-text-on-accent: #101426;
+
+  /* Utility colors */
+  --color-success: #22C55E;
+  --color-error: #EF4444;
+  --color-warning: #F59E0B;
+  --color-info: #00D4FF;
+
+  /* Borders and effects */
+  --color-border: #303953;
+  --color-border-focus: var(--color-accent);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.25);
+  --shadow-primary: 0 8px 25px rgba(108, 99, 255, 0.30);
+  --gradient-primary: linear-gradient(120deg, var(--color-primary), #9385FF);
+  --gradient-hero: radial-gradient(circle at 75% 30%, rgba(108, 99, 255, 0.22), transparent 45%);
+
+  /* Typography */
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+  --font-size-xl: 1.25rem;    /* 20px */
+  --font-size-2xl: 2rem;      /* 32px */
+  --font-size-3xl: 2.5rem;    /* 40px */
+  --font-size-display: clamp(2.375rem, 5vw, 4.0625rem);
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  --line-height-tight: 1.15;
+  --line-height-normal: 1.6;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.25rem;  /* 20px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-10: 2.5rem; /* 40px */
+  --space-12: 3rem;    /* 48px */
+  --space-16: 4rem;    /* 64px */
+  --space-20: 5rem;    /* 80px */
+
+  /* Border radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container-width: 1200px;
+  --content-width: 1150px;
+  --header-height: 76px;
+  --section-padding-y: 90px;
+  --section-padding-x: 25px;
+
+  /* Borders */
+  --border-width: 1px;
+  --border-default: var(--border-width) solid var(--color-border);
+
+  /* Motion */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+  --hover-lift: translateY(-5px);
+
+  /* Layering */
+  --z-header: 100;
+  --z-dropdown: 110;
+  --z-modal: 1000;
+}
+
+/* Tablet token adjustments */
+@media (max-width: 900px) {
+  :root {
+    --section-padding-y: 70px;
+  }
+}
+
+/* Mobile token adjustments */
+@media (max-width: 600px) {
+  :root {
+    --section-padding-y: 60px;
+    --section-padding-x: 18px;
+    --header-height: auto;
+  }
+}
